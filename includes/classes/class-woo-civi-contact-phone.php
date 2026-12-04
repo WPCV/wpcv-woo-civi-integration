@@ -22,7 +22,6 @@ class WPCV_Woo_Civi_Contact_Phone {
 	 * Sync enabled flag.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var bool
 	 */
 	public $sync_enabled = false;

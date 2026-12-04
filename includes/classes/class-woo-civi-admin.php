@@ -22,7 +22,6 @@ class WPCV_Woo_Civi_Admin {
 	 * Admin Page reference.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $admin_page;
@@ -31,7 +30,6 @@ class WPCV_Woo_Civi_Admin {
 	 * Admin Page slug.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $admin_page_slug = 'wpcv_admin';

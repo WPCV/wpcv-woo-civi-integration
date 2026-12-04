@@ -22,7 +22,6 @@ class WPCV_Woo_Civi_Order {
 	 * Whether or not the Order is created via the WooCommerce Checkout.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var bool
 	 */
 	public $is_checkout = false;

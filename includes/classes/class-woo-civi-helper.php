@@ -24,7 +24,6 @@ class WPCV_Woo_Civi_Helper {
 	 * Array of key/value pairs holding the active Financial Types.
 	 *
 	 * @since 2.0
-	 * @access public
 	 * @var array
 	 */
 	public $financial_types;
@@ -35,7 +34,6 @@ class WPCV_Woo_Civi_Helper {
 	 * Array of key/value pairs holding the WooCommerce/CiviCRM Address Location Types.
 	 *
 	 * @since 2.0
-	 * @access public
 	 * @var array
 	 */
 	public $mapped_location_types;
@@ -829,6 +827,11 @@ class WPCV_Woo_Civi_Helper {
 
 		$all_product_types = wc_get_product_types();
 
+		// Return early if all are required.
+		if ( $raw ) {
+			return $all_product_types;
+		}
+
 		/**
 		 * Filter the WooCommerce Product Types.
 		 *
@@ -1084,7 +1087,7 @@ class WPCV_Woo_Civi_Helper {
 		 * @see https://bugs.php.net/bug.php?id=45543
 		 * @see https://bugs.php.net/bug.php?id=45528
 		 */
-		if ( empty( $tzstring ) && 0 != $offset && floor( $offset ) == $offset ) { // phpcs:ignore WordPress.PHP.StrictComparisons.LooseComparison
+		if ( empty( $tzstring ) && 0 != $offset && floor( $offset ) == $offset ) { // phpcs:ignore
 			$offset_string = $offset > 0 ? "-$offset" : '+' . absint( $offset );
 			$tzstring      = 'Etc/GMT' . $offset_string;
 		}

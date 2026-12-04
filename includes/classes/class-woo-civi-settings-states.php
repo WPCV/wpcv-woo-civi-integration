@@ -24,7 +24,6 @@ class WPCV_Woo_Civi_Settings_States {
 	 * Array of CiviCRM Countries in the form of array( 'country_id' => 'iso_code' ).
 	 *
 	 * @since 2.0
-	 * @access public
 	 * @var array
 	 */
 	public $civicrm_countries = [];
@@ -34,7 +33,6 @@ class WPCV_Woo_Civi_Settings_States {
 	 * CiviCRM States.
 	 *
 	 * @since 2.0
-	 * @access public
 	 * @var array
 	 */
 	public $civicrm_states = [];

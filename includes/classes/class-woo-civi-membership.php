@@ -24,7 +24,6 @@ class WPCV_Woo_Civi_Membership {
 	 * True if the CiviMember component is active, false by default.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var bool
 	 */
 	public $active = false;
@@ -33,7 +32,6 @@ class WPCV_Woo_Civi_Membership {
 	 * WooCommerce Product meta key holding the CiviCRM Membership ID.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $meta_key = '_woocommerce_civicrm_membership_type_id';
@@ -42,7 +40,6 @@ class WPCV_Woo_Civi_Membership {
 	 * WooCommerce Product meta key holding the CiviCRM Membership Price Field Value ID.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $pfv_key = '_woocommerce_civicrm_membership_pfv_id';
@@ -408,7 +405,7 @@ class WPCV_Woo_Civi_Membership {
 		$membership_types_options = [];
 		$membership_types_options = array_reduce(
 			$result['values'],
-			function( $list, $membership_type ) {
+			function ( $list, $membership_type ) {
 				$list[ (int) $membership_type['id'] ] = $membership_type['name'];
 				return $list;
 			},

@@ -47,7 +47,6 @@ class WPCV_Woo_Civi {
 	 * The class instance.
 	 *
 	 * @since 2.0
-	 * @access private
 	 * @var WPCV_Woo_Civi
 	 */
 	private static $instance;
@@ -56,7 +55,6 @@ class WPCV_Woo_Civi {
 	 * The Migrate object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Admin_Migrate
 	 */
 	public $migrate;
@@ -65,7 +63,6 @@ class WPCV_Woo_Civi {
 	 * The Admin object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Admin
 	 */
 	public $admin;
@@ -74,7 +71,6 @@ class WPCV_Woo_Civi {
 	 * The Helper object.
 	 *
 	 * @since 2.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Helper
 	 */
 	public $helper;
@@ -83,7 +79,6 @@ class WPCV_Woo_Civi {
 	 * The Settings object.
 	 *
 	 * @since 2.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Settings
 	 */
 	public $settings;
@@ -92,7 +87,6 @@ class WPCV_Woo_Civi {
 	 * The Network Settings object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Settings_Network
 	 */
 	public $settings_network;
@@ -101,7 +95,6 @@ class WPCV_Woo_Civi {
 	 * CiviCRM States/Provinces object.
 	 *
 	 * @since 2.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Settings_States
 	 */
 	public $settings_states;
@@ -110,7 +103,6 @@ class WPCV_Woo_Civi {
 	 * WooCommerce Product Settings object.
 	 *
 	 * @since 2.2
-	 * @access public
 	 * @var WPCV_Woo_Civi_Settings_Products
 	 */
 	public $settings_products;
@@ -120,7 +112,6 @@ class WPCV_Woo_Civi {
 	 *
 	 * @since 2.0
 	 * @since 3.0 Renamed from "sync".
-	 * @access public
 	 * @var WPCV_Woo_Civi_Contact
 	 */
 	public $contact;
@@ -129,7 +120,6 @@ class WPCV_Woo_Civi {
 	 * WooCommerce Contribution object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Contribution
 	 */
 	public $contribution;
@@ -138,7 +128,6 @@ class WPCV_Woo_Civi {
 	 * WooCommerce Order integration object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Order
 	 */
 	public $order;
@@ -147,7 +136,6 @@ class WPCV_Woo_Civi {
 	 * Source management object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Source
 	 */
 	public $source;
@@ -156,7 +144,6 @@ class WPCV_Woo_Civi {
 	 * Tax/VAT management object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Tax
 	 */
 	public $tax;
@@ -165,7 +152,6 @@ class WPCV_Woo_Civi {
 	 * Products object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Products
 	 */
 	public $products;
@@ -176,7 +162,6 @@ class WPCV_Woo_Civi {
 	 * Initialised as false for easier "enabled" testing.
 	 *
 	 * @since 2.2
-	 * @access public
 	 * @var WPCV_Woo_Civi_Products_Custom
 	 */
 	public $products_custom = false;
@@ -185,7 +170,6 @@ class WPCV_Woo_Civi {
 	 * WooCommerce Variable Products object.
 	 *
 	 * @since 2.2
-	 * @access public
 	 * @var WPCV_Woo_Civi_Products_Variable
 	 */
 	public $products_variable;
@@ -194,7 +178,6 @@ class WPCV_Woo_Civi {
 	 * Campaign management object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Campaign
 	 */
 	public $campaign;
@@ -203,7 +186,6 @@ class WPCV_Woo_Civi {
 	 * Membership management object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Membership
 	 */
 	public $membership;
@@ -212,7 +194,6 @@ class WPCV_Woo_Civi {
 	 * Participant management object.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Participant
 	 */
 	public $participant;

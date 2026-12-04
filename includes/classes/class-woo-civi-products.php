@@ -22,7 +22,6 @@ class WPCV_Woo_Civi_Products {
 	 * WooCommerce Product meta key holding the CiviCRM Entity Type.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $entity_key = '_woocommerce_civicrm_entity_type';
@@ -31,7 +30,6 @@ class WPCV_Woo_Civi_Products {
 	 * WooCommerce Product meta key holding the CiviCRM Financial Type ID.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $financial_type_key = '_woocommerce_civicrm_financial_type_id';
@@ -40,7 +38,6 @@ class WPCV_Woo_Civi_Products {
 	 * WooCommerce Product meta key holding the CiviCRM Contribution Price Field Value ID.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $pfv_key = '_woocommerce_civicrm_contribution_pfv_id';
@@ -49,7 +46,6 @@ class WPCV_Woo_Civi_Products {
 	 * Hold the Purchase Activity Details when building Line Items.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var array
 	 */
 	public $purchase_activity = [];
@@ -58,7 +54,6 @@ class WPCV_Woo_Civi_Products {
 	 * WooCommerce Products Controller.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WC_REST_Products_Controller
 	 */
 	public $products_controller;
@@ -67,7 +62,6 @@ class WPCV_Woo_Civi_Products {
 	 * WooCommerce Variations Controller.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var WC_REST_Product_Variations_Controller
 	 */
 	public $variations_controller;

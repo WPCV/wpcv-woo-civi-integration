@@ -24,7 +24,6 @@ class WPCV_Woo_Civi_Contribution {
 	 * True if the CiviContribute component is active, false by default.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var bool
 	 */
 	public $active = false;
@@ -33,7 +32,6 @@ class WPCV_Woo_Civi_Contribution {
 	 * WooCommerce Order meta key holding the CiviCRM Contribution ID.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $meta_key = '_woocommerce_civicrm_contribution_id';

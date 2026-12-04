@@ -22,7 +22,6 @@ class WC_Product_CiviCRM_Contribution extends WC_Product_Simple {
 	 * WooCommerce Product Type.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $product_type = 'civicrm_contribution';

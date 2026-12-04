@@ -23,7 +23,6 @@ class WPCV_Woo_Civi_Admin_Migrate {
 	 * Migration Page reference.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $migrate_page;
@@ -32,7 +31,6 @@ class WPCV_Woo_Civi_Admin_Migrate {
 	 * Migration Page slug.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $migrate_page_slug = 'wpcv_woocivi_migrate';
@@ -41,7 +39,6 @@ class WPCV_Woo_Civi_Admin_Migrate {
 	 * The number of Products to process per AJAX request.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var integer
 	 */
 	public $step_count = 10;
