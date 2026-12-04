@@ -9,7 +9,8 @@
 // Exit if accessed directly.
 defined( 'ABSPATH' ) || exit;
 
-?><!-- assets/templates/metaboxes/metabox-admin-membership.php -->
+?>
+<!-- assets/templates/metaboxes/metabox-admin-membership.php -->
 <?php
 
 /**
