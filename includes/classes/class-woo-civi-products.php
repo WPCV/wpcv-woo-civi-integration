@@ -904,6 +904,40 @@ class WPCV_Woo_Civi_Products {
 	}
 
 	/**
+	 * Deletes a WooCommerce Product.
+	 *
+	 * @since 3.1.5
+	 *
+	 * @param array $params The set of data to delete the WooCommerce Product.
+	 * @return array $product The array of WooCommerce Product data, or empty on failure.
+	 */
+	public function delete_product( $params ) {
+
+		// Bail if there is no Product ID.
+		if ( empty( $params['id'] ) ) {
+			return false;
+		}
+
+		// Build request.
+		$request = new WP_REST_Request( 'DELETE' );
+		$request->set_body_params( $params );
+
+		// Maybe initialise the Products Controller.
+		if ( ! isset( $this->products_controller ) ) {
+			$this->products_controller = new WC_REST_Products_Controller();
+		}
+
+		// Delete the Product.
+		$result = $this->products_controller->delete_item( $request );
+
+		// The Product data is what we want.
+		$product = isset( $result->data ) ? $result->data : false;
+
+		return $product;
+
+	}
+
+	/**
 	 * Creates a WooCommerce Product Variation.
 	 *
 	 * @since 3.0
@@ -937,7 +971,7 @@ class WPCV_Woo_Civi_Products {
 	 *
 	 * @since 3.1.3
 	 *
-	 * @param array $params The set of data to create the WooCommerce Product Variation.
+	 * @param array $params The set of data to update the WooCommerce Product Variation.
 	 * @return array $variation The array of WooCommerce Product Variation data, or empty on failure.
 	 */
 	public function update_variation( $params ) {
@@ -956,8 +990,42 @@ class WPCV_Woo_Civi_Products {
 			$this->variations_controller = new WC_REST_Product_Variations_Controller();
 		}
 
-		// Create the Product Variation.
+		// Update the Product Variation.
 		$result = $this->variations_controller->update_item( $request );
+
+		// The Product Variation data is what we want.
+		$variation = isset( $result->data ) ? $result->data : false;
+
+		return $variation;
+
+	}
+
+	/**
+	 * Deletes a WooCommerce Product Variation.
+	 *
+	 * @since 3.1.5
+	 *
+	 * @param array $params The set of data to delete the WooCommerce Product Variation.
+	 * @return array $variation The array of WooCommerce Product Variation data, or empty on failure.
+	 */
+	public function delete_variation( $params ) {
+
+		// Bail if there is no Variation ID.
+		if ( empty( $params['id'] ) ) {
+			return false;
+		}
+
+		// Build request.
+		$request = new WP_REST_Request( 'DELETE' );
+		$request->set_body_params( $params );
+
+		// Maybe initialise the Variations Controller.
+		if ( ! isset( $this->variations_controller ) ) {
+			$this->variations_controller = new WC_REST_Product_Variations_Controller();
+		}
+
+		// Delete the Product Variation.
+		$result = $this->variations_controller->delete_item( $request );
 
 		// The Product Variation data is what we want.
 		$variation = isset( $result->data ) ? $result->data : false;
