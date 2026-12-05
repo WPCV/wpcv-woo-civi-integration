@@ -22,7 +22,6 @@ class WPCV_Woo_Civi_Products_Custom {
 	 * WooCommerce Custom Product Types meta keys.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var array
 	 */
 	public $product_types_meta = [
@@ -49,7 +48,6 @@ class WPCV_Woo_Civi_Products_Custom {
 	 * These are defined in the class constructor so that they can be translated.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var array
 	 */
 	public $product_names = [];

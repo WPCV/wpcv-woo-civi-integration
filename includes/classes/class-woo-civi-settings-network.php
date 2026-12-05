@@ -22,7 +22,6 @@ class WPCV_Woo_Civi_Settings_Network {
 	 * Network Settings key.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $settings_key = 'woocommerce_civicrm_network_settings';

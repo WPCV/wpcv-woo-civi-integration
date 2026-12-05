@@ -24,7 +24,6 @@ class WPCV_Woo_Civi_Participant {
 	 * True if the CiviEvent component is active, false by default.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var bool
 	 */
 	public $active = false;
@@ -33,7 +32,6 @@ class WPCV_Woo_Civi_Participant {
 	 * WooCommerce Product meta key holding the CiviCRM Event ID.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $event_key = '_woocommerce_civicrm_event_id';
@@ -42,7 +40,6 @@ class WPCV_Woo_Civi_Participant {
 	 * WooCommerce Product meta key holding the CiviCRM Participant Role ID.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $role_key = '_woocommerce_civicrm_participant_role_id';
@@ -51,7 +48,6 @@ class WPCV_Woo_Civi_Participant {
 	 * WooCommerce Product meta key holding the CiviCRM Participant Price Field Value ID.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $pfv_key = '_woocommerce_civicrm_participant_pfv_id';

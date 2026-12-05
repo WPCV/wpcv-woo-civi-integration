@@ -23,7 +23,6 @@ class WPCV_Woo_Civi_Contact {
 	 * The Email sync object.
 	 *
 	 * @since 2.1
-	 * @access public
 	 * @var WPCV_Woo_Civi_Contact_Email
 	 */
 	public $email;
@@ -32,7 +31,6 @@ class WPCV_Woo_Civi_Contact {
 	 * The Phone sync object.
 	 *
 	 * @since 2.1
-	 * @access public
 	 * @var WPCV_Woo_Civi_Contact_Phone
 	 */
 	public $phone;
@@ -41,7 +39,6 @@ class WPCV_Woo_Civi_Contact {
 	 * The Address sync object.
 	 *
 	 * @since 2.1
-	 * @access public
 	 * @var WPCV_Woo_Civi_Contact_Address
 	 */
 	public $address;
@@ -50,7 +47,6 @@ class WPCV_Woo_Civi_Contact {
 	 * The Orders Contact Tab management object.
 	 *
 	 * @since 2.0
-	 * @access public
 	 * @var WPCV_Woo_Civi_Contact_Orders_Tab
 	 */
 	public $orders_tab;
@@ -59,7 +55,6 @@ class WPCV_Woo_Civi_Contact {
 	 * WooCommerce Order meta key holding the CiviCRM Contact ID.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $meta_key = '_woocommerce_civicrm_contact_id';
@@ -68,7 +63,6 @@ class WPCV_Woo_Civi_Contact {
 	 * Whether or not the Order is created via the WooCommerce Checkout.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var bool
 	 */
 	public $is_checkout = false;

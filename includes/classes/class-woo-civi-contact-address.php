@@ -36,7 +36,6 @@ class WPCV_Woo_Civi_Contact_Address {
 	 * Sync enabled flag.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var bool
 	 */
 	public $sync_enabled = false;
@@ -47,7 +46,6 @@ class WPCV_Woo_Civi_Contact_Address {
 	 * Array of key/value pairs holding the Address Location Types.
 	 *
 	 * @since 2.0
-	 * @access public
 	 * @var array
 	 */
 	public $location_types;

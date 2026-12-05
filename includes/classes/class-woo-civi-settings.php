@@ -26,7 +26,6 @@ class WPCV_Woo_Civi_Settings {
 	 * The installed version of the plugin.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $plugin_version;

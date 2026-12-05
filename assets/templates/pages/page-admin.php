@@ -22,7 +22,7 @@ defined( 'ABSPATH' ) || exit;
 	<p>
 		<?php
 
-		echo sprintf(
+		printf(
 			/* translators: 1: Opening anchor tag, 2: Closing anchor tag */
 			esc_html__( 'If you are looking for the WooCommerce settings for this plugin, you can %1$sfind them here%2$s.', 'wpcv-woo-civi-integration' ),
 			'<a href="' . esc_url( admin_url( 'admin.php?page=wc-settings&tab=woocommerce_civicrm' ) ) . '">',

@@ -22,7 +22,6 @@ class WPCV_Woo_Civi_Products_Variable {
 	 * WooCommerce Product meta key holding the CiviCRM Entity Type.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $entity_key = '_wpcv_wci_variable_civicrm_entity_type';
@@ -31,7 +30,6 @@ class WPCV_Woo_Civi_Products_Variable {
 	 * WooCommerce Product Variation meta keys.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var array
 	 */
 	public $product_variation_meta = [

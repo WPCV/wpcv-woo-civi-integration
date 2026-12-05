@@ -51,6 +51,16 @@ do_action( 'wpcv_woo_civi/admin/metabox/event/before' );
 <?php endif; ?>
 
 <table class="form-table">
+	<?php
+
+	/**
+	 * Before first table row of Configure Product for Event section.
+	 *
+	 * @since 3.1.5
+	 */
+	do_action( 'wpcv_woo_civi/admin/metabox/event/table/configure/before' );
+
+	?>
 	<?php if ( ! empty( $metabox['args']['custom_product_type_exists'] ) ) : ?>
 		<tr>
 			<th scope="row">
@@ -123,6 +133,16 @@ do_action( 'wpcv_woo_civi/admin/metabox/event/before' );
 			<?php endif; ?>
 		</td>
 	</tr>
+	<?php
+
+	/**
+	 * After final table row of Configure Product for Event section.
+	 *
+	 * @since 3.1.5
+	 */
+	do_action( 'wpcv_woo_civi/admin/metabox/event/table/configure/after' );
+
+	?>
 </table>
 
 <div class="event_feedback">

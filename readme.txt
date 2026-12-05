@@ -3,7 +3,7 @@ Contributors: needle, bastho, mecachisenros, rajeshrhino, kcristiano, tadpolecc
 Donate link: https://www.paypal.me/interactivist
 Tags: civicrm, woocommerce, integration
 Requires at least: 5.7
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 3.1.5a
 Requires PHP: 7.4
 License: GPLv2 or later

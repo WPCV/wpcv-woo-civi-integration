@@ -22,7 +22,6 @@ class WPCV_Woo_Civi_Source {
 	 * WooCommerce Order meta key holding the Source string.
 	 *
 	 * @since 3.0
-	 * @access public
 	 * @var string
 	 */
 	public $meta_key = '_order_source';

@@ -33,16 +33,23 @@
 		<exclude name="Squiz.PHP.CommentedOutCode.Found" />
 		<exclude name="Squiz.Commenting.BlockComment.HasEmptyLineBefore" />
 
+		<!-- Allow some stylistic choices. -->
+		<exclude name="Universal.Files.SeparateFunctionsFromOO.Mixed" />
+		<exclude name="PSR2.Classes.ClassDeclaration.CloseBraceAfterBody" />
+		<exclude name="PSR2.Methods.FunctionClosingBrace.SpacingBeforeClose" />
+		<exclude name="Squiz.Commenting.VariableComment.SinceTagNotAllowed" />
+		<exclude name="Universal.ControlStructures.DisallowLonelyIf.Found" />
+
 	</rule>
 
 	<rule ref="WordPress.WP.I18n">
 		<properties>
-			<property name="text_domain" type="array" value="wpcv-woo-civi-integration" />
+			<property name="text_domain" value="wpcv-woo-civi-integration" />
 		</properties>
 	</rule>
 
 	<!-- Enforce short array syntax. -->
-	<rule ref="Generic.Arrays.DisallowShortArraySyntax.Found">
+	<rule ref="Universal.Arrays.DisallowShortArraySyntax.Found">
 		<severity>0</severity>
 	</rule>
 	<rule ref="Generic.Arrays.DisallowLongArraySyntax.Found" />
