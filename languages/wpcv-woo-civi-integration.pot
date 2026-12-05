@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Integrate CiviCRM with WooCommerce 3.1.4a\n"
+"Project-Id-Version: Integrate CiviCRM with WooCommerce 3.1.5a\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wpcv-woo-civi-integration\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-07-27T17:32:16+00:00\n"
+"POT-Creation-Date: 2026-12-05T12:23:28+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wpcv-woo-civi-integration\n"
@@ -18,8 +18,8 @@ msgstr ""
 #: wpcv-woo-civi-integration.php
 #: assets/templates/pages/page-admin-migrate.php:18
 #: assets/templates/pages/page-admin.php:18
-#: includes/classes/class-woo-civi-admin-migrate.php:194
-#: includes/classes/class-woo-civi-admin.php:114
+#: includes/classes/class-woo-civi-admin-migrate.php:191
+#: includes/classes/class-woo-civi-admin.php:112
 msgid "Integrate CiviCRM with WooCommerce"
 msgstr ""
 
@@ -93,31 +93,31 @@ msgstr ""
 
 #: assets/templates/metaboxes/metabox-admin-contribution.php:24
 #: assets/templates/metaboxes/metabox-admin-event.php:47
-#: assets/templates/metaboxes/metabox-admin-membership.php:23
+#: assets/templates/metaboxes/metabox-admin-membership.php:24
 msgid "Configure the Product that you want to create."
 msgstr ""
 
 #: assets/templates/metaboxes/metabox-admin-contribution.php:34
-#: assets/templates/metaboxes/metabox-admin-event.php:57
-#: assets/templates/metaboxes/metabox-admin-membership.php:33
+#: assets/templates/metaboxes/metabox-admin-event.php:67
+#: assets/templates/metaboxes/metabox-admin-membership.php:34
 msgid "Product Type"
 msgstr ""
 
 #: assets/templates/metaboxes/metabox-admin-contribution.php:39
-#: assets/templates/metaboxes/metabox-admin-event.php:62
-#: assets/templates/metaboxes/metabox-admin-membership.php:38
+#: assets/templates/metaboxes/metabox-admin-event.php:72
+#: assets/templates/metaboxes/metabox-admin-membership.php:39
 msgid "Simple"
 msgstr ""
 
 #: assets/templates/metaboxes/metabox-admin-contribution.php:40
-#: includes/classes/class-woo-civi-helper.php:145
-#: includes/classes/class-woo-civi-products-custom.php:78
+#: includes/classes/class-woo-civi-helper.php:143
+#: includes/classes/class-woo-civi-products-custom.php:76
 msgid "CiviCRM Contribution"
 msgstr ""
 
 #: assets/templates/metaboxes/metabox-admin-contribution.php:48
-#: assets/templates/metaboxes/metabox-admin-event.php:87
-#: assets/templates/metaboxes/metabox-admin-membership.php:47
+#: assets/templates/metaboxes/metabox-admin-event.php:97
+#: assets/templates/metaboxes/metabox-admin-membership.php:48
 #: assets/templates/woocommerce/admin/list-tables/views/html-product-list-bulk-edit.php:35
 #: assets/templates/woocommerce/admin/list-tables/views/html-product-list-quick-edit.php:35
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-panel-civicrm.php:55
@@ -125,7 +125,7 @@ msgstr ""
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-contribution.php:44
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-membership.php:45
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:63
-#: includes/classes/class-woo-civi-settings.php:244
+#: includes/classes/class-woo-civi-settings.php:243
 msgid "Financial Type"
 msgstr ""
 
@@ -134,19 +134,19 @@ msgid "Choose the Financial Type that is assigned to Contribution Payments. When
 msgstr ""
 
 #: assets/templates/metaboxes/metabox-admin-contribution.php:65
-#: assets/templates/metaboxes/metabox-admin-event.php:104
-#: assets/templates/metaboxes/metabox-admin-membership.php:80
+#: assets/templates/metaboxes/metabox-admin-event.php:114
+#: assets/templates/metaboxes/metabox-admin-membership.php:81
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-panel-civicrm.php:73
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-panel-variation.php:73
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-contribution.php:62
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-membership.php:84
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:116
-#: includes/classes/class-woo-civi-membership.php:649
-#: includes/classes/class-woo-civi-membership.php:778
-#: includes/classes/class-woo-civi-membership.php:828
-#: includes/classes/class-woo-civi-participant.php:993
-#: includes/classes/class-woo-civi-participant.php:1183
-#: includes/classes/class-woo-civi-participant.php:1238
+#: includes/classes/class-woo-civi-membership.php:646
+#: includes/classes/class-woo-civi-membership.php:775
+#: includes/classes/class-woo-civi-membership.php:825
+#: includes/classes/class-woo-civi-participant.php:989
+#: includes/classes/class-woo-civi-participant.php:1179
+#: includes/classes/class-woo-civi-participant.php:1234
 msgid "Price Field Value"
 msgstr ""
 
@@ -154,30 +154,30 @@ msgstr ""
 #. translators: 1: Event Title, 2: Price Field Value label
 #. translators: 1: Price Set title, 2: Price Field label
 #: assets/templates/metaboxes/metabox-admin-contribution.php:74
-#: assets/templates/metaboxes/metabox-admin-event.php:113
-#: assets/templates/metaboxes/metabox-admin-membership.php:89
+#: assets/templates/metaboxes/metabox-admin-event.php:123
+#: assets/templates/metaboxes/metabox-admin-membership.php:90
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-panel-civicrm.php:79
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-panel-variation.php:80
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-contribution.php:68
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-membership.php:90
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:122
-#: includes/classes/class-woo-civi-admin.php:809
-#: includes/classes/class-woo-civi-admin.php:888
-#: includes/classes/class-woo-civi-admin.php:996
-#: includes/classes/class-woo-civi-helper.php:550
-#: includes/classes/class-woo-civi-membership.php:655
-#: includes/classes/class-woo-civi-membership.php:785
-#: includes/classes/class-woo-civi-membership.php:835
-#: includes/classes/class-woo-civi-participant.php:999
-#: includes/classes/class-woo-civi-participant.php:1190
-#: includes/classes/class-woo-civi-participant.php:1245
+#: includes/classes/class-woo-civi-admin.php:807
+#: includes/classes/class-woo-civi-admin.php:886
+#: includes/classes/class-woo-civi-admin.php:994
+#: includes/classes/class-woo-civi-helper.php:548
+#: includes/classes/class-woo-civi-membership.php:652
+#: includes/classes/class-woo-civi-membership.php:782
+#: includes/classes/class-woo-civi-membership.php:832
+#: includes/classes/class-woo-civi-participant.php:995
+#: includes/classes/class-woo-civi-participant.php:1186
+#: includes/classes/class-woo-civi-participant.php:1241
 #, php-format
 msgid "%1$s (%2$s)"
 msgstr ""
 
 #: assets/templates/metaboxes/metabox-admin-contribution.php:83
-#: assets/templates/metaboxes/metabox-admin-event.php:122
-#: assets/templates/metaboxes/metabox-admin-membership.php:98
+#: assets/templates/metaboxes/metabox-admin-event.php:132
+#: assets/templates/metaboxes/metabox-admin-membership.php:99
 msgid "When you select more than one Price Field Value, a Variable Product will be created instead. Only add Price Field Values from the same Price Set."
 msgstr ""
 
@@ -187,18 +187,18 @@ msgstr ""
 
 #: assets/templates/metaboxes/metabox-admin-event.php:32
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:80
-#: includes/classes/class-woo-civi-participant.php:959
-#: includes/classes/class-woo-civi-participant.php:1076
+#: includes/classes/class-woo-civi-participant.php:955
+#: includes/classes/class-woo-civi-participant.php:1072
 msgid "Search for a CiviCRM Event&hellip;"
 msgstr ""
 
 #: assets/templates/metaboxes/metabox-admin-event.php:33
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:81
-#: includes/classes/class-woo-civi-campaign.php:243
-#: includes/classes/class-woo-civi-campaign.php:323
-#: includes/classes/class-woo-civi-participant.php:595
-#: includes/classes/class-woo-civi-participant.php:960
-#: includes/classes/class-woo-civi-participant.php:1077
+#: includes/classes/class-woo-civi-campaign.php:240
+#: includes/classes/class-woo-civi-campaign.php:320
+#: includes/classes/class-woo-civi-participant.php:591
+#: includes/classes/class-woo-civi-participant.php:956
+#: includes/classes/class-woo-civi-participant.php:1073
 msgid "None"
 msgstr ""
 
@@ -206,41 +206,41 @@ msgstr ""
 msgid "Choose the CiviCRM Event that you want to create the Product from."
 msgstr ""
 
-#: assets/templates/metaboxes/metabox-admin-event.php:63
-#: includes/classes/class-woo-civi-participant.php:819
-#: includes/classes/class-woo-civi-products-custom.php:80
+#: assets/templates/metaboxes/metabox-admin-event.php:73
+#: includes/classes/class-woo-civi-participant.php:815
+#: includes/classes/class-woo-civi-products-custom.php:78
 msgid "CiviCRM Participant"
 msgstr ""
 
-#: assets/templates/metaboxes/metabox-admin-event.php:71
+#: assets/templates/metaboxes/metabox-admin-event.php:81
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:102
-#: includes/classes/class-woo-civi-participant.php:981
-#: includes/classes/class-woo-civi-participant.php:1093
-#: includes/classes/class-woo-civi-participant.php:1171
-#: includes/classes/class-woo-civi-participant.php:1226
+#: includes/classes/class-woo-civi-participant.php:977
+#: includes/classes/class-woo-civi-participant.php:1089
+#: includes/classes/class-woo-civi-participant.php:1167
+#: includes/classes/class-woo-civi-participant.php:1222
 msgid "Participant Role"
 msgstr ""
 
-#: assets/templates/metaboxes/metabox-admin-event.php:98
+#: assets/templates/metaboxes/metabox-admin-event.php:108
 msgid "Choose the Financial Type that is assigned to Payments made by Participants. When using a Price Field Value that is part of a Price Set, the Financial Type assigned to the Price Field Value will be used."
 msgstr ""
 
-#: assets/templates/metaboxes/metabox-admin-membership.php:39
-#: includes/classes/class-woo-civi-membership.php:560
-#: includes/classes/class-woo-civi-products-custom.php:79
+#: assets/templates/metaboxes/metabox-admin-membership.php:40
+#: includes/classes/class-woo-civi-membership.php:557
+#: includes/classes/class-woo-civi-products-custom.php:77
 msgid "CiviCRM Membership"
 msgstr ""
 
-#: assets/templates/metaboxes/metabox-admin-membership.php:58
+#: assets/templates/metaboxes/metabox-admin-membership.php:59
 msgid "Choose the Financial Type that is assigned to Payments made by Members. When using a Price Field Value that is part of a Price Set, the Financial Type assigned to the Price Field Value will be used."
 msgstr ""
 
-#: assets/templates/metaboxes/metabox-admin-membership.php:64
+#: assets/templates/metaboxes/metabox-admin-membership.php:65
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-membership.php:71
-#: includes/classes/class-woo-civi-membership.php:638
-#: includes/classes/class-woo-civi-membership.php:708
-#: includes/classes/class-woo-civi-membership.php:766
-#: includes/classes/class-woo-civi-membership.php:816
+#: includes/classes/class-woo-civi-membership.php:635
+#: includes/classes/class-woo-civi-membership.php:705
+#: includes/classes/class-woo-civi-membership.php:763
+#: includes/classes/class-woo-civi-membership.php:813
 msgid "Membership Type"
 msgstr ""
 
@@ -302,7 +302,7 @@ msgid "This plugin needs to store some information in WooCommerce Order metadata
 msgstr ""
 
 #: assets/templates/metaboxes/metabox-migrate-info.php:70
-#: wpcv-woo-civi-integration.php:573
+#: wpcv-woo-civi-integration.php:554
 msgid "Settings"
 msgstr ""
 
@@ -374,9 +374,9 @@ msgstr ""
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-contribution.php:64
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-membership.php:86
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:118
-#: includes/classes/class-woo-civi-helper.php:543
-#: includes/classes/class-woo-civi-membership.php:651
-#: includes/classes/class-woo-civi-participant.php:995
+#: includes/classes/class-woo-civi-helper.php:541
+#: includes/classes/class-woo-civi-membership.php:648
+#: includes/classes/class-woo-civi-participant.php:991
 msgid "Select a Price Field"
 msgstr ""
 
@@ -398,8 +398,8 @@ msgid "Select The Price Field for this Variation."
 msgstr ""
 
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-membership.php:64
-#: includes/classes/class-woo-civi-membership.php:632
-#: includes/classes/class-woo-civi-membership.php:697
+#: includes/classes/class-woo-civi-membership.php:629
+#: includes/classes/class-woo-civi-membership.php:694
 msgid "Select a Membership Type"
 msgstr ""
 
@@ -408,31 +408,31 @@ msgid "Select the Membership Type to be created in CiviCRM. The Membership will 
 msgstr ""
 
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-membership.php:97
-#: includes/classes/class-woo-civi-membership.php:662
+#: includes/classes/class-woo-civi-membership.php:659
 msgid "Select The Price Field for the Membership."
 msgstr ""
 
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:79
-#: includes/classes/class-woo-civi-participant.php:958
-#: includes/classes/class-woo-civi-participant.php:1068
-#: includes/classes/class-woo-civi-participant.php:1164
+#: includes/classes/class-woo-civi-participant.php:954
+#: includes/classes/class-woo-civi-participant.php:1064
+#: includes/classes/class-woo-civi-participant.php:1160
 msgid "Event"
 msgstr ""
 
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:88
-#: includes/classes/class-woo-civi-participant.php:967
+#: includes/classes/class-woo-civi-participant.php:963
 msgid "Select an Event if you would like this Product to create an Event Participant in CiviCRM."
 msgstr ""
 
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:95
-#: includes/classes/class-woo-civi-participant.php:974
-#: includes/classes/class-woo-civi-participant.php:1060
+#: includes/classes/class-woo-civi-participant.php:970
+#: includes/classes/class-woo-civi-participant.php:1056
 msgid "Select a Participant Role"
 msgstr ""
 
 #: assets/templates/woocommerce/admin/meta-boxes/views/html-product-data-settings-participant.php:104
-#: includes/classes/class-woo-civi-participant.php:983
-#: includes/classes/class-woo-civi-participant.php:1095
+#: includes/classes/class-woo-civi-participant.php:979
+#: includes/classes/class-woo-civi-participant.php:1091
 msgid "Select a Participant Role for the Event Participant."
 msgstr ""
 
@@ -441,228 +441,228 @@ msgid "Select The Price Field for the Participant."
 msgstr ""
 
 #. translators: 1: Opening strong tag, 2: Closing strong tag
-#: includes/classes/class-woo-civi-admin-migrate.php:131
+#: includes/classes/class-woo-civi-admin-migrate.php:128
 #, php-format
 msgid "You can now deactivate %1$sWooCommerce CiviCRM%2$s."
 msgstr ""
 
 #. translators: 1: Opening anchor tag, 2: Closing anchor tag
-#: includes/classes/class-woo-civi-admin-migrate.php:142
+#: includes/classes/class-woo-civi-admin-migrate.php:139
 #, php-format
 msgid "Please visit the %1$sPlugins Page%2$s to deactivate it."
 msgstr ""
 
 #. translators: 1: Message, 2: Link
-#: includes/classes/class-woo-civi-admin-migrate.php:149
+#: includes/classes/class-woo-civi-admin-migrate.php:146
 #, php-format
 msgid "%1$s %2$s"
 msgstr ""
 
 #. translators: 1: Opening strong tag, 2: Closing strong tag, 3: Opening anchor tag, 4: Closing anchor tag
-#: includes/classes/class-woo-civi-admin-migrate.php:158
+#: includes/classes/class-woo-civi-admin-migrate.php:155
 #, php-format
 msgid "%1$sWooCommerce CiviCRM%2$s has become %1$sIntegrate CiviCRM with WooCommerce%2$s. Please visit the %3$sMigration Page%4$s to switch over."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:195
-#: includes/classes/class-woo-civi-admin.php:115
+#: includes/classes/class-woo-civi-admin-migrate.php:192
+#: includes/classes/class-woo-civi-admin.php:113
 msgid "WooCommerce"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:248
+#: includes/classes/class-woo-civi-admin-migrate.php:245
 msgid "{{total_products}} Products to clean up..."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:249
+#: includes/classes/class-woo-civi-admin-migrate.php:246
 msgid "Processing Products {{from_product}} to {{to_product}}"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:250
+#: includes/classes/class-woo-civi-admin-migrate.php:247
 msgid "Processing Products {{from_product}} to {{to_product}} complete"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:251
+#: includes/classes/class-woo-civi-admin-migrate.php:248
 msgid "{{total_orders}} Orders to clean up..."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:252
+#: includes/classes/class-woo-civi-admin-migrate.php:249
 msgid "Upgrading Orders {{from_order}} to {{to_order}}"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:253
+#: includes/classes/class-woo-civi-admin-migrate.php:250
 msgid "Upgrading Orders {{from_order}} to {{to_order}} complete"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:254
+#: includes/classes/class-woo-civi-admin-migrate.php:251
 msgid "All done!"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:313
-#: includes/classes/class-woo-civi-admin-migrate.php:318
-#: includes/classes/class-woo-civi-admin.php:256
-#: includes/classes/class-woo-civi-admin.php:261
+#: includes/classes/class-woo-civi-admin-migrate.php:310
+#: includes/classes/class-woo-civi-admin-migrate.php:315
+#: includes/classes/class-woo-civi-admin.php:254
+#: includes/classes/class-woo-civi-admin.php:259
 msgid "You do not have permission to access this page."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:391
+#: includes/classes/class-woo-civi-admin-migrate.php:388
 msgid "Migration Tasks"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:393
+#: includes/classes/class-woo-civi-admin-migrate.php:390
 msgid "Migration Complete"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:406
+#: includes/classes/class-woo-civi-admin-migrate.php:403
 msgid "Upgrade Products"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:408
-#: includes/classes/class-woo-civi-admin-migrate.php:423
+#: includes/classes/class-woo-civi-admin-migrate.php:405
+#: includes/classes/class-woo-civi-admin-migrate.php:420
 msgid "Continue Upgrading"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:421
+#: includes/classes/class-woo-civi-admin-migrate.php:418
 msgid "Upgrade Orders"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin-migrate.php:440
+#: includes/classes/class-woo-civi-admin-migrate.php:437
 msgid "Confirm Migration"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:177
-#: includes/classes/class-woo-civi-admin.php:448
-#: includes/classes/class-woo-civi-admin.php:479
-#: includes/classes/class-woo-civi-admin.php:513
+#: includes/classes/class-woo-civi-admin.php:175
+#: includes/classes/class-woo-civi-admin.php:446
+#: includes/classes/class-woo-civi-admin.php:477
+#: includes/classes/class-woo-civi-admin.php:511
 msgid "Create Product"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:178
+#: includes/classes/class-woo-civi-admin.php:176
 msgid "Creating..."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:183
-#: includes/classes/class-woo-civi-admin.php:184
+#: includes/classes/class-woo-civi-admin.php:181
+#: includes/classes/class-woo-civi-admin.php:182
 msgid "Dismiss this notice."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:333
-#: includes/classes/class-woo-civi-products-custom.php:355
-#: includes/classes/class-woo-civi-products-variable.php:263
+#: includes/classes/class-woo-civi-admin.php:331
+#: includes/classes/class-woo-civi-products-custom.php:353
+#: includes/classes/class-woo-civi-products-variable.php:261
 msgid "Select a Financial Type"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:392
+#: includes/classes/class-woo-civi-admin.php:390
 msgid "Create Product for Event"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:623
+#: includes/classes/class-woo-civi-admin.php:621
 msgid "Could not create WooCommerce Product."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:635
+#: includes/classes/class-woo-civi-admin.php:633
 msgid "Authentication failed."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:645
+#: includes/classes/class-woo-civi-admin.php:643
 msgid "Unrecognised Event."
 msgstr ""
 
 #. translators: 1: Opening anchor tag, 2: Closing anchor tag
-#: includes/classes/class-woo-civi-admin.php:664
+#: includes/classes/class-woo-civi-admin.php:662
 #, php-format
 msgid "WooCommerce Product successfully created. %1$sView Product%1$s"
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:687
+#: includes/classes/class-woo-civi-admin.php:685
 msgid "Unrecognised parameters."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:694
+#: includes/classes/class-woo-civi-admin.php:692
 msgid "Unrecognised Product Type."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:701
+#: includes/classes/class-woo-civi-admin.php:699
 msgid "Unrecognised Financial Type."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:708
+#: includes/classes/class-woo-civi-admin.php:706
 msgid "Unrecognised Price Field Values."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:715
+#: includes/classes/class-woo-civi-admin.php:713
 msgid "Unrecognised Event ID."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:722
+#: includes/classes/class-woo-civi-admin.php:720
 msgid "Unrecognised Participant Role."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:799
-#: includes/classes/class-woo-civi-admin.php:878
+#: includes/classes/class-woo-civi-admin.php:797
+#: includes/classes/class-woo-civi-admin.php:876
 msgid "Unrecognised Price Field Value."
 msgstr ""
 
-#: includes/classes/class-woo-civi-admin.php:934
+#: includes/classes/class-woo-civi-admin.php:932
 msgid "Unrecognised Price Field."
 msgstr ""
 
-#: includes/classes/class-woo-civi-campaign.php:535
+#: includes/classes/class-woo-civi-campaign.php:532
 msgid "Default Campaign"
 msgstr ""
 
-#: includes/classes/class-woo-civi-campaign.php:536
+#: includes/classes/class-woo-civi-campaign.php:533
 msgid "The default Campaign can be overridden on individual Orders."
 msgstr ""
 
-#: includes/classes/class-woo-civi-campaign.php:675
+#: includes/classes/class-woo-civi-campaign.php:672
 msgid "Unable to fetch Campaign"
 msgstr ""
 
-#: includes/classes/class-woo-civi-campaign.php:735
+#: includes/classes/class-woo-civi-campaign.php:732
 msgid "Campaign"
 msgstr ""
 
-#: includes/classes/class-woo-civi-campaign.php:805
+#: includes/classes/class-woo-civi-campaign.php:802
 msgid "All campaigns"
 msgstr ""
 
-#: includes/classes/class-woo-civi-campaign.php:905
+#: includes/classes/class-woo-civi-campaign.php:902
 msgid "CiviCRM Campaign:"
 msgstr ""
 
-#: includes/classes/class-woo-civi-campaign.php:906
+#: includes/classes/class-woo-civi-campaign.php:903
 msgid "CiviCRM Campaign"
 msgstr ""
 
 #. translators: 1: Address Type, 2: Street Address
-#: includes/classes/class-woo-civi-contact-address.php:233
+#: includes/classes/class-woo-civi-contact-address.php:231
 #, php-format
 msgid "Created new CiviCRM Address of type %1$s: %2$s"
 msgstr ""
 
 #. translators: 1: Address Type, 2: Street Address
-#: includes/classes/class-woo-civi-contact-address.php:240
+#: includes/classes/class-woo-civi-contact-address.php:238
 #, php-format
 msgid "Updated CiviCRM Address of type %1$s: %2$s"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact-address.php:641
+#: includes/classes/class-woo-civi-contact-address.php:639
 msgid "A numeric ID must be present to update an Address."
 msgstr ""
 
 #. translators: 1: Location Type, 2: Email
-#: includes/classes/class-woo-civi-contact-email.php:169
+#: includes/classes/class-woo-civi-contact-email.php:168
 #, php-format
 msgid "Created new CiviCRM Email of type %1$s: %2$s"
 msgstr ""
 
 #. translators: 1: Location Type, 2: Email
-#: includes/classes/class-woo-civi-contact-email.php:176
+#: includes/classes/class-woo-civi-contact-email.php:175
 #, php-format
 msgid "Updated CiviCRM Email of type %1$s: %2$s"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact-email.php:478
+#: includes/classes/class-woo-civi-contact-email.php:477
 msgid "A numeric ID must be present to update an Email record."
 msgstr ""
 
@@ -710,290 +710,290 @@ msgid "Failed"
 msgstr ""
 
 #. translators: 1: Location Type, 2: Phone Number
-#: includes/classes/class-woo-civi-contact-phone.php:176
+#: includes/classes/class-woo-civi-contact-phone.php:175
 #, php-format
 msgid "Created new CiviCRM Phone of type %1$s: %2$s"
 msgstr ""
 
 #. translators: 1: Location Type, 2: Phone Number
-#: includes/classes/class-woo-civi-contact-phone.php:183
+#: includes/classes/class-woo-civi-contact-phone.php:182
 #, php-format
 msgid "Updated CiviCRM Phone of type %1$s: %2$s"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact-phone.php:493
+#: includes/classes/class-woo-civi-contact-phone.php:492
 msgid "A numeric ID must be present to update a Phone record."
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:261
+#: includes/classes/class-woo-civi-contact.php:255
 msgid "CiviCRM Contact could not be fetched"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:270
+#: includes/classes/class-woo-civi-contact.php:264
 msgid "CiviCRM Contact could not be created"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:278
+#: includes/classes/class-woo-civi-contact.php:272
 msgid "CiviCRM Contact could not be updated"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:328
+#: includes/classes/class-woo-civi-contact.php:322
 msgid "Failed to get Contact by ID"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:392
+#: includes/classes/class-woo-civi-contact.php:386
 msgid "Failed to get Contact by Email"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:618
+#: includes/classes/class-woo-civi-contact.php:612
 msgid "Unable to retrieve CiviCRM UFMatch data."
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:733
+#: includes/classes/class-woo-civi-contact.php:727
 msgid "A numeric ID must be present to update a Contact."
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:832
-#: includes/classes/class-woo-civi-contact.php:930
+#: includes/classes/class-woo-civi-contact.php:826
+#: includes/classes/class-woo-civi-contact.php:924
 msgid "Unknown Name"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:836
+#: includes/classes/class-woo-civi-contact.php:830
 msgid "WooCommerce Purchase"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:843
+#: includes/classes/class-woo-civi-contact.php:837
 msgid "Unable to create Contact"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:938
+#: includes/classes/class-woo-civi-contact.php:932
 msgid "Unable to update Contact"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:1047
+#: includes/classes/class-woo-civi-contact.php:1041
 msgid "Individual"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:1048
+#: includes/classes/class-woo-civi-contact.php:1042
 msgid "Household"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:1049
+#: includes/classes/class-woo-civi-contact.php:1043
 msgid "Organization"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:1158
+#: includes/classes/class-woo-civi-contact.php:1152
 msgid "WooCommerce Account"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:1172
+#: includes/classes/class-woo-civi-contact.php:1166
 msgid "Unable to update Contact after WooCommerce Signup"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contact.php:1371
+#: includes/classes/class-woo-civi-contact.php:1365
 msgid "No Sub-type selected"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contribution.php:151
+#: includes/classes/class-woo-civi-contribution.php:149
 msgid "Error trying to find Contribution by ID"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contribution.php:271
+#: includes/classes/class-woo-civi-contribution.php:269
 msgid "Error try to find Contribution by Invoice ID"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contribution.php:369
+#: includes/classes/class-woo-civi-contribution.php:367
 msgid "Error when creating/updating a Contribution"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contribution.php:416
+#: includes/classes/class-woo-civi-contribution.php:414
 msgid "A numeric ID must be present to update a Contribution."
 msgstr ""
 
-#: includes/classes/class-woo-civi-contribution.php:456
+#: includes/classes/class-woo-civi-contribution.php:454
 msgid "Unable to create an Order via the CiviCRM Order API"
 msgstr ""
 
-#: includes/classes/class-woo-civi-contribution.php:769
-#: includes/classes/class-woo-civi-helper.php:102
+#: includes/classes/class-woo-civi-contribution.php:767
+#: includes/classes/class-woo-civi-helper.php:100
 msgid "Unable to create Payment record."
 msgstr ""
 
-#: includes/classes/class-woo-civi-contribution.php:921
+#: includes/classes/class-woo-civi-contribution.php:919
 msgid "Unable to create a Note for a Contribution."
 msgstr ""
 
-#: includes/classes/class-woo-civi-contribution.php:999
+#: includes/classes/class-woo-civi-contribution.php:997
 msgid "Unable to update Contribution Status"
 msgstr ""
 
 #. translators: %s: The name of the requested CiviCRM Setting
-#: includes/classes/class-woo-civi-helper.php:99
+#: includes/classes/class-woo-civi-helper.php:97
 #, php-format
 msgid "Unable to fetch the \"%s\" setting."
 msgstr ""
 
-#: includes/classes/class-woo-civi-helper.php:144
+#: includes/classes/class-woo-civi-helper.php:142
 msgid "Do not sync to CiviCRM"
 msgstr ""
 
-#: includes/classes/class-woo-civi-helper.php:320
+#: includes/classes/class-woo-civi-helper.php:318
 msgid "Unable to fetch Price Sets"
 msgstr ""
 
-#: includes/classes/class-woo-civi-helper.php:390
+#: includes/classes/class-woo-civi-helper.php:388
 msgid "Unable to fetch Price Field Values"
 msgstr ""
 
-#: includes/classes/class-woo-civi-helper.php:696
+#: includes/classes/class-woo-civi-helper.php:694
 msgid "Unable to fetch Decimal Separator"
 msgstr ""
 
-#: includes/classes/class-woo-civi-helper.php:765
+#: includes/classes/class-woo-civi-helper.php:763
 msgid "Unable to fetch Thousand Separator"
 msgstr ""
 
-#: includes/classes/class-woo-civi-membership.php:240
-#: includes/classes/class-woo-civi-source.php:272
+#: includes/classes/class-woo-civi-membership.php:237
+#: includes/classes/class-woo-civi-source.php:271
 msgid "Shop"
 msgstr ""
 
-#: includes/classes/class-woo-civi-membership.php:382
+#: includes/classes/class-woo-civi-membership.php:379
 msgid "Unable to retrieve CiviCRM Membership Types."
 msgstr ""
 
-#: includes/classes/class-woo-civi-membership.php:455
+#: includes/classes/class-woo-civi-membership.php:452
 msgid "Unable to retrieve CiviCRM Membership Type."
 msgstr ""
 
-#: includes/classes/class-woo-civi-membership.php:518
+#: includes/classes/class-woo-civi-membership.php:515
 msgid "Unable to retrieve default Membership Price Field ID"
 msgstr ""
 
-#: includes/classes/class-woo-civi-membership.php:640
+#: includes/classes/class-woo-civi-membership.php:637
 msgid "Select a Membership Type if you would like this Product to create a Membership in CiviCRM. The Membership will be created (with duration, plan, etc.) based on the settings in CiviCRM."
 msgstr ""
 
-#: includes/classes/class-woo-civi-membership.php:710
+#: includes/classes/class-woo-civi-membership.php:707
 msgid "Select a Membership Type if you would like this Product Variation to create a Membership in CiviCRM. The Membership will be created (with duration, plan, etc.) based on the settings in CiviCRM."
 msgstr ""
 
-#: includes/classes/class-woo-civi-membership.php:758
-#: includes/classes/class-woo-civi-membership.php:781
-#: includes/classes/class-woo-civi-participant.php:1156
-#: includes/classes/class-woo-civi-participant.php:1186
+#: includes/classes/class-woo-civi-membership.php:755
+#: includes/classes/class-woo-civi-membership.php:778
+#: includes/classes/class-woo-civi-participant.php:1152
+#: includes/classes/class-woo-civi-participant.php:1182
 msgid "- No Change -"
 msgstr ""
 
-#: includes/classes/class-woo-civi-membership.php:808
-#: includes/classes/class-woo-civi-membership.php:831
-#: includes/classes/class-woo-civi-participant.php:1214
-#: includes/classes/class-woo-civi-participant.php:1241
+#: includes/classes/class-woo-civi-membership.php:805
+#: includes/classes/class-woo-civi-membership.php:828
+#: includes/classes/class-woo-civi-participant.php:1210
+#: includes/classes/class-woo-civi-participant.php:1237
 #: includes/classes/class-woo-civi-settings-products.php:586
 #: includes/classes/class-woo-civi-settings-products.php:591
 msgid "Not set"
 msgstr ""
 
 #. translators: %s: The View Contribution link
-#: includes/classes/class-woo-civi-order.php:296
+#: includes/classes/class-woo-civi-order.php:295
 #, php-format
 msgid "Contribution %s has been created in CiviCRM"
 msgstr ""
 
-#: includes/classes/class-woo-civi-order.php:316
-#: includes/classes/class-woo-civi-order.php:338
+#: includes/classes/class-woo-civi-order.php:315
+#: includes/classes/class-woo-civi-order.php:337
 msgid "View"
 msgstr ""
 
 #. translators: %s: The link to the Contact in CiviCRM
-#: includes/classes/class-woo-civi-order.php:319
+#: includes/classes/class-woo-civi-order.php:318
 #, php-format
 msgid "Created new CiviCRM Contact - %s"
 msgstr ""
 
 #. translators: %s: The link to the Contact in CiviCRM
-#: includes/classes/class-woo-civi-order.php:341
+#: includes/classes/class-woo-civi-order.php:340
 #, php-format
 msgid "CiviCRM Contact Updated - %s"
 msgstr ""
 
-#: includes/classes/class-woo-civi-order.php:380
+#: includes/classes/class-woo-civi-order.php:379
 msgid "CiviCRM Contact:"
 msgstr ""
 
-#: includes/classes/class-woo-civi-order.php:380
+#: includes/classes/class-woo-civi-order.php:379
 msgid "View Contact in CiviCRM"
 msgstr ""
 
 #. translators: 1: Source text, 2: Product name
-#: includes/classes/class-woo-civi-participant.php:301
+#: includes/classes/class-woo-civi-participant.php:297
 #, php-format
 msgid "%1$s: %2$s"
 msgstr ""
 
-#: includes/classes/class-woo-civi-participant.php:712
+#: includes/classes/class-woo-civi-participant.php:708
 msgid "Unable to retrieve CiviCRM Participant Role Option Group."
 msgstr ""
 
-#: includes/classes/class-woo-civi-participant.php:1006
+#: includes/classes/class-woo-civi-participant.php:1002
 msgid "Select The Price Field for the Event Participant."
 msgstr ""
 
-#: includes/classes/class-woo-civi-participant.php:1069
+#: includes/classes/class-woo-civi-participant.php:1065
 msgid "Select an Event if you would like this Product Variation to create an Event Participant in CiviCRM."
 msgstr ""
 
-#: includes/classes/class-woo-civi-participant.php:1166
-#: includes/classes/class-woo-civi-participant.php:1222
+#: includes/classes/class-woo-civi-participant.php:1162
+#: includes/classes/class-woo-civi-participant.php:1218
 msgid "Edit the Product to set the Event"
 msgstr ""
 
-#: includes/classes/class-woo-civi-products-custom.php:283
+#: includes/classes/class-woo-civi-products-custom.php:281
 #: includes/classes/class-woo-civi-settings-products.php:96
 msgid "CiviCRM Settings"
 msgstr ""
 
-#: includes/classes/class-woo-civi-products-variable.php:143
+#: includes/classes/class-woo-civi-products-variable.php:141
 msgid "CiviCRM Entity"
 msgstr ""
 
 #. translators: 1: Product Name, 2: Quantity
-#: includes/classes/class-woo-civi-products.php:375
+#: includes/classes/class-woo-civi-products.php:369
 #, php-format
 msgid "%1$s x %2$s"
 msgstr ""
 
-#: includes/classes/class-woo-civi-products.php:525
+#: includes/classes/class-woo-civi-products.php:519
 msgid "There must be a default Shipping Financial Type set."
 msgstr ""
 
-#: includes/classes/class-woo-civi-products.php:609
+#: includes/classes/class-woo-civi-products.php:603
 msgid "Unable to retrieve default Contribution Price Field ID"
 msgstr ""
 
-#: includes/classes/class-woo-civi-products.php:816
+#: includes/classes/class-woo-civi-products.php:810
 msgid "Error trying to find Line Items by Contribution ID"
 msgstr ""
 
+#: includes/classes/class-woo-civi-settings-network.php:90
 #: includes/classes/class-woo-civi-settings-network.php:91
-#: includes/classes/class-woo-civi-settings-network.php:92
-#: includes/classes/class-woo-civi-settings-network.php:115
+#: includes/classes/class-woo-civi-settings-network.php:114
 msgid "Integrate CiviCRM with WooCommerce Settings"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings-network.php:140
+#: includes/classes/class-woo-civi-settings-network.php:139
 msgid "General settings"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings-network.php:147
+#: includes/classes/class-woo-civi-settings-network.php:146
 msgid "Main WooCommerce Site ID"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings-network.php:154
+#: includes/classes/class-woo-civi-settings-network.php:153
 msgid "The ID of the Site where the WooCommerce Shop is located."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings-network.php:212
+#: includes/classes/class-woo-civi-settings-network.php:211
 msgid "Cheating uh?"
 msgstr ""
 
@@ -1023,191 +1023,191 @@ msgstr ""
 msgid "— No Change —"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:144
+#: includes/classes/class-woo-civi-settings.php:143
 msgid "CiviCRM"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:208
+#: includes/classes/class-woo-civi-settings.php:207
 msgid "Order settings"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:210
+#: includes/classes/class-woo-civi-settings.php:209
 msgid "This plugin needs to know some information to configure the Orders that are created in CiviCRM."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:229
+#: includes/classes/class-woo-civi-settings.php:228
 msgid "Pay Later Payment Methods"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:234
+#: includes/classes/class-woo-civi-settings.php:233
 msgid "Select all the WooCommerce Payment Methods that are considered \"Pay Later\" in CiviCRM."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:238
+#: includes/classes/class-woo-civi-settings.php:237
 msgid "Do not create 0 amount Contributions"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:240
+#: includes/classes/class-woo-civi-settings.php:239
 msgid "Do not create Contributions for Orders with a total of 0, e.g. for free Products or when using a Coupon."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:246
+#: includes/classes/class-woo-civi-settings.php:245
 msgid "CiviCRM needs to know what Financial Type to assign to an Order when there are multiple Products in that Order. (Note: every Product that creates a Contribution in CiviCRM should have its Entity Type, Financial Type and Price Field specified in its \"CiviCRM Settings\" tab.)"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:251
+#: includes/classes/class-woo-civi-settings.php:250
 msgid "Shipping Financial Type"
 msgstr ""
 
 #. translators: 1: Opening anchor tag, 2: Closing anchor tag
-#: includes/classes/class-woo-civi-settings.php:254
+#: includes/classes/class-woo-civi-settings.php:253
 #, php-format
 msgid "Tip: you can manage your %1$sFinancial Types in CiviCRM%2$s."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:309
+#: includes/classes/class-woo-civi-settings.php:308
 msgid "Product settings"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:319
+#: includes/classes/class-woo-civi-settings.php:318
 msgid "Product Types with CiviCRM Settings"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:324
+#: includes/classes/class-woo-civi-settings.php:323
 msgid "Select the WooCommerce Product Types to show the CiviCRM Settings panel on. You will need to update this setting if you enable additional plugins that provide Custom Product Types that you want to include as Line Items in CiviCRM Orders."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:385
+#: includes/classes/class-woo-civi-settings.php:384
 msgid "Contact settings"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:395
+#: includes/classes/class-woo-civi-settings.php:394
 msgid "Contact Type"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:397
+#: includes/classes/class-woo-civi-settings.php:396
 msgid "Select the type of Contact that is created when an Order is processed. The most common (and recommended) configuration is to have this set to \"Individual\". Stick with the default unless you have a good reason to change it."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:402
+#: includes/classes/class-woo-civi-settings.php:401
 msgid "Contact Sub-type"
 msgstr ""
 
 #. translators: 1: Opening anchor tag, 2: Closing anchor tag
-#: includes/classes/class-woo-civi-settings.php:405
+#: includes/classes/class-woo-civi-settings.php:404
 #, php-format
 msgid "Select the sub-type that is assigned to Contacts created (or updated) when an Order is processed. Leave this set to \"No Sub-type selected\" if you do not want new Contacts to have a sub-type. Tip: you can manage your %1$sContact Sub-types in CiviCRM%2$s."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:410
+#: includes/classes/class-woo-civi-settings.php:409
 msgid "Dedupe Rule"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:412
+#: includes/classes/class-woo-civi-settings.php:411
 msgid "Select the Dedupe Rule to use when matching Users to Contacts."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:474
+#: includes/classes/class-woo-civi-settings.php:473
 msgid "Address, Phone and Email settings"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:496
+#: includes/classes/class-woo-civi-settings.php:495
 msgid "Billing Location Type"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:502
+#: includes/classes/class-woo-civi-settings.php:501
 msgid "Shipping Location Type"
 msgstr ""
 
 #. translators: 1: Opening anchor tag, 2: Closing anchor tag
-#: includes/classes/class-woo-civi-settings.php:505
+#: includes/classes/class-woo-civi-settings.php:504
 #, php-format
 msgid "Tip: you can manage your %1$sLocation Types in CiviCRM%2$s."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:510
+#: includes/classes/class-woo-civi-settings.php:509
 msgid "Sync Address"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:512
+#: includes/classes/class-woo-civi-settings.php:511
 msgid "Synchronize WooCommerce User Address with its matching CiviCRM Contact Address and vice versa."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:516
+#: includes/classes/class-woo-civi-settings.php:515
 msgid "Sync Billing Phone"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:518
+#: includes/classes/class-woo-civi-settings.php:517
 msgid "Synchronize WooCommerce User Billing Phone Number with its matching CiviCRM Contact Billing Phone Number and vice versa."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:522
+#: includes/classes/class-woo-civi-settings.php:521
 msgid "Sync Billing Email"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:524
+#: includes/classes/class-woo-civi-settings.php:523
 msgid "Synchronize WooCommerce User Billing Email with its matching CiviCRM Contact Billing Email and vice versa."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:574
+#: includes/classes/class-woo-civi-settings.php:573
 msgid "Other settings"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:595
+#: includes/classes/class-woo-civi-settings.php:594
 msgid "Hide \"Woo Orders\" Tab for non-customers"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:597
+#: includes/classes/class-woo-civi-settings.php:596
 msgid "Remove the \"Woo Orders\" Tab from the CiviCRM Contact screen for non-customer Contacts."
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:601
+#: includes/classes/class-woo-civi-settings.php:600
 msgid "Replace WooCommerce States"
 msgstr ""
 
-#: includes/classes/class-woo-civi-settings.php:603
+#: includes/classes/class-woo-civi-settings.php:602
 msgid "WARNING, POSSIBLE DATA LOSS! If enabled, this plugin will replace the list of States/Countries in WooCommerce with the States/Provinces list from CiviCRM. If this is not a fresh install of WooCommerce and CiviCRM, then you WILL lose any existing State/Country data for existing Customers. Any WooCommerce Settings that rely on State/Country will have to be reconfigured."
 msgstr ""
 
-#: includes/classes/class-woo-civi-source.php:333
+#: includes/classes/class-woo-civi-source.php:332
 msgid "Source"
 msgstr ""
 
-#: includes/classes/class-woo-civi-source.php:386
+#: includes/classes/class-woo-civi-source.php:385
 msgid "All sources"
 msgstr ""
 
-#: includes/classes/class-woo-civi-source.php:463
+#: includes/classes/class-woo-civi-source.php:462
 msgid "CiviCRM Source:"
 msgstr ""
 
-#: includes/classes/class-woo-civi-source.php:464
+#: includes/classes/class-woo-civi-source.php:463
 msgid "CiviCRM Source"
 msgstr ""
 
-#: includes/products/class-woo-civi-product-contribution.php:64
-#: includes/products/class-woo-civi-product-contribution.php:81
+#: includes/products/class-woo-civi-product-contribution.php:63
+#: includes/products/class-woo-civi-product-contribution.php:80
 msgid "CiviCRM Contributions cannot be stock managed."
 msgstr ""
 
-#: includes/products/class-woo-civi-product-contribution.php:98
+#: includes/products/class-woo-civi-product-contribution.php:97
 msgid "CiviCRM Contributions cannot be backordered."
 msgstr ""
 
-#: includes/products/class-woo-civi-product-membership.php:64
-#: includes/products/class-woo-civi-product-membership.php:81
+#: includes/products/class-woo-civi-product-membership.php:63
+#: includes/products/class-woo-civi-product-membership.php:80
 msgid "CiviCRM Memberships cannot be stock managed."
 msgstr ""
 
-#: includes/products/class-woo-civi-product-membership.php:98
+#: includes/products/class-woo-civi-product-membership.php:97
 msgid "CiviCRM Memberships cannot be backordered."
 msgstr ""
 
-#: includes/products/class-woo-civi-product-participant.php:64
-#: includes/products/class-woo-civi-product-participant.php:81
+#: includes/products/class-woo-civi-product-participant.php:63
+#: includes/products/class-woo-civi-product-participant.php:80
 msgid "CiviCRM Participants cannot be stock managed."
 msgstr ""
 
-#: includes/products/class-woo-civi-product-participant.php:98
+#: includes/products/class-woo-civi-product-participant.php:97
 msgid "CiviCRM Participants cannot be backordered."
 msgstr ""
